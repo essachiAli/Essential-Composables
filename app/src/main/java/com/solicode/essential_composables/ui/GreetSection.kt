@@ -11,7 +11,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.unit.dp
-import com.solicode.hellocounter.R
+import com.solicode.essential_composables.R
 import kotlin.takeIf
 import kotlin.text.isNotBlank
 import kotlin.text.trim
